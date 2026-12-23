@@ -2,6 +2,7 @@ payload:
   - DOMAIN-SUFFIX,movie-pilot.org
   - DOMAIN-SUFFIX,graphql.anilist.co
   - DOMAIN-SUFFIX,musicbrainz.org
+  - DOMAIN-SUFFIX,api.bgm.tv
   - DOMAIN-SUFFIX,m.dian115.com
   - DOMAIN-SUFFIX,l.dian115.com
   - DOMAIN-SUFFIX,repo.istoreos.com
