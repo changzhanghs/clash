@@ -5,6 +5,8 @@ payload:
   - DOMAIN-SUFFIX,api.bgm.tv
   - DOMAIN-SUFFIX,m.dian115.com
   - DOMAIN-SUFFIX,l.dian115.com
+  - DOMAIN-SUFFIX,re0.me
+  - DOMAIN-SUFFIX,hdhaven.com
   - DOMAIN-SUFFIX,repo.istoreos.com
   - DOMAIN-SUFFIX,hdhaven.com
   - DOMAIN-SUFFIX,challenges.cloudflare.com
